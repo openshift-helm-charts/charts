@@ -22440,6 +22440,39 @@ entries:
     urls:
     - https://github.com/openshift-helm-charts/charts/releases/download/hashicorp-vault-0.34.1/vault-0.34.1.tgz
     version: 0.34.1
+  - annotations:
+      charts.openshift.io/digest: sha256:0085c14e4701a21bf976fbeb7f86b6b1656fcb23003b47e3a5597bcfdee8eb6a
+      charts.openshift.io/lastCertifiedTimestamp: '2026-11-30T07:00:17.531527+00:00'
+      charts.openshift.io/name: HashiCorp Vault
+      charts.openshift.io/provider: HashiCorp
+      charts.openshift.io/providerType: partner
+      charts.openshift.io/submissionTimestamp: '2026-11-30T07:02:25.307277+00:00'
+      charts.openshift.io/supportedOpenShiftVersions: '>=4.7'
+      charts.openshift.io/testedOpenShiftVersion: '4.23'
+    apiVersion: v2
+    appVersion: 2.2.2
+    description: Official HashiCorp Vault Chart
+    digest: 08ff675cc7b942724bd261058e3fe8df3850912bf35a31ca7fbefab801ce5e51
+    home: https://www.vaultproject.io
+    icon: https://github.com/hashicorp/vault/raw/f22d202cde2018f9455dec755118a9b84586e082/Vault_PrimaryLogo_Black.png
+    keywords:
+    - vault
+    - security
+    - encryption
+    - secrets
+    - management
+    - automation
+    - infrastructure
+    kubeVersion: '>= 1.20.0-0'
+    name: vault
+    sources:
+    - https://github.com/hashicorp/vault
+    - https://github.com/hashicorp/vault-helm
+    - https://github.com/hashicorp/vault-k8s
+    - https://github.com/hashicorp/vault-csi-provider
+    urls:
+    - https://github.com/openshift-helm-charts/charts/releases/download/hashicorp-vault-0.35.0/vault-0.35.0.tgz
+    version: 0.35.0
   vhsm:
   - annotations:
       charts.openshift.io/digest: sha256:5f1bc27fd08754f1e97a5ba5326501ef5dae1ef42a2a64974717c0128605d7ea
@@ -24372,4 +24405,4 @@ entries:
     urls:
     - https://github.com/openshift-helm-charts/charts/releases/download/yugabytedb-yugaware-openshift-2024.2.0/yugaware-openshift-2024.2.0.tgz
     version: 2024.2.0
-generated: '2026-11-27T18:08:15.409788+00:00'
+generated: '2026-11-30T07:02:25.087725+00:00'
