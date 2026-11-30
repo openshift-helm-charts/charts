@@ -2158,6 +2158,39 @@ entries:
     urls:
     - https://github.com/openshift-helm-charts/charts/releases/download/ellanetworks-ella-ims-0.0.2/ella-ims-0.0.2.tgz
     version: 0.0.2
+  ella-smsc:
+  - annotations:
+      charts.openshift.io/digest: sha256:bbd1f7e72bcc55c6129dbc27ff89fab3dd2b79eb15b001d502661214f064f639
+      charts.openshift.io/lastCertifiedTimestamp: '2026-11-30T22:31:23.063749+00:00'
+      charts.openshift.io/name: Ella SMSC
+      charts.openshift.io/provider: Ella Networks Inc.
+      charts.openshift.io/providerType: partner
+      charts.openshift.io/submissionTimestamp: '2026-11-30T22:41:37.248897+00:00'
+      charts.openshift.io/supportURL: https://github.com/ellanetworks/smsc/issues
+      charts.openshift.io/supportedOpenShiftVersions: '>=4.17'
+      charts.openshift.io/testedOpenShiftVersion: '4.23'
+    apiVersion: v2
+    appVersion: v0.1.4
+    description: Ella SMSC, an SMS service center for private 4G and 5G networks.
+    digest: 4e0cfeaab9c748e1a48580619068798f77766e84e2f38eff3fcb201e33ff6526
+    home: https://docs.ellanetworks.com/smsc/
+    icon: https://raw.githubusercontent.com/ellanetworks/smsc/main/docs/images/logo-mark.svg
+    keywords:
+    - smsc
+    - sms
+    - diameter
+    - smpp
+    kubeVersion: '>=1.30.0-0'
+    maintainers:
+    - name: Ella Networks
+      url: https://ellanetworks.com
+    name: ella-smsc
+    sources:
+    - https://github.com/ellanetworks/smsc
+    type: application
+    urls:
+    - https://github.com/openshift-helm-charts/charts/releases/download/ellanetworks-ella-smsc-0.1.4/ella-smsc-0.1.4.tgz
+    version: 0.1.4
   enterprise-helm:
   - annotations:
       charts.openshift.io/category: AI/Machine Learning
@@ -24405,4 +24438,4 @@ entries:
     urls:
     - https://github.com/openshift-helm-charts/charts/releases/download/yugabytedb-yugaware-openshift-2024.2.0/yugaware-openshift-2024.2.0.tgz
     version: 2024.2.0
-generated: '2026-11-30T07:02:25.087725+00:00'
+generated: '2026-11-30T22:41:37.070259+00:00'
