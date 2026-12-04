@@ -9777,6 +9777,51 @@ entries:
     urls:
     - https://github.com/openshift-helm-charts/charts/releases/download/redhat-redhat-cryostat-2.2.0/redhat-cryostat-2.2.0.tgz
     version: 2.2.0
+  - annotations:
+      charts.openshift.io/archs: x86_64, aarch64
+      charts.openshift.io/digest: sha256:6b175dcdc69d9a0416fb355995cb614344e8bbfed9ed3207a3510925a8d1efc0
+      charts.openshift.io/lastCertifiedTimestamp: '2026-12-04T18:10:32.363589+00:00'
+      charts.openshift.io/name: Red Hat build of Cryostat
+      charts.openshift.io/provider: Red Hat
+      charts.openshift.io/providerType: community
+      charts.openshift.io/submissionTimestamp: '2026-12-04T18:13:02.075123+00:00'
+      charts.openshift.io/supportURL: https://github.com/cryostatio/cryostat-helm
+      charts.openshift.io/supportedOpenShiftVersions: '>=4.12'
+      charts.openshift.io/testedOpenShiftVersion: N/A
+    apiVersion: v2
+    appVersion: 4.3.0-redhat
+    description: Securely manage JFR recordings for your containerized Java workloads
+    digest: c71dcbea016be7ffb8bbf1e977d6ee3d801d7dfaf72a6475eac41f5314399e6a
+    home: https://cryostat.io
+    icon: https://raw.githubusercontent.com/cryostatio/cryostat-helm/main/docs/images/cryostat-icon.svg
+    keywords:
+    - flightrecorder
+    - java
+    - jdk
+    - jfr
+    - jmc
+    - missioncontrol
+    - monitoring
+    - profiling
+    - diagnostic
+    kubeVersion: '>= 1.25.0-0'
+    maintainers:
+    - name: The Cryostat Community
+      url: https://groups.google.com/g/cryostat-development
+    name: redhat-cryostat
+    sources:
+    - https://github.com/cryostatio/cryostat
+    - https://github.com/cryostatio/cryostat-core
+    - https://github.com/cryostatio/cryostat-web
+    - https://github.com/cryostatio/jfr-datasource
+    - https://github.com/cryostatio/cryostat-grafana-dashboard
+    - https://github.com/cryostatio/cryostat-db
+    - https://github.com/cryostatio/cryostat-storage
+    - https://github.com/openshift/oauth-proxy
+    type: application
+    urls:
+    - https://github.com/openshift-helm-charts/charts/releases/download/redhat-redhat-cryostat-2.3.0/redhat-cryostat-2.3.0.tgz
+    version: 2.3.0
   redhat-data-grid:
   - annotations:
       charts.openshift.io/digest: sha256:4a60f63bec9744cc6b6261ae1b81670a96c3e9d95c1bb259894b4b2220a42549
@@ -24597,4 +24642,4 @@ entries:
     urls:
     - https://github.com/openshift-helm-charts/charts/releases/download/yugabytedb-yugaware-openshift-2024.2.0/yugaware-openshift-2024.2.0.tgz
     version: 2024.2.0
-generated: '2026-12-02T22:46:37.019316+00:00'
+generated: '2026-12-04T18:13:01.845062+00:00'
