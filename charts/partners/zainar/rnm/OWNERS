@@ -1,9 +1,11 @@
 chart:
   name: rnm
-  shortDescription: unknown
+  shortDescription: 'Helm chart for Zainar RNM '
 providerDelivery: true
 publicPgpKey: unknown
-users: []
+users:
+- githubUsername: andreip-zainar
+- githubUsername: danielpostolache
 vendor:
   label: zainar
   name: ZaiNar
