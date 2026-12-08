@@ -1,0 +1,107 @@
+apiversion: v1
+kind: verify-report
+metadata:
+    tool:
+        verifier-version: 1.16.2
+        profile:
+            VendorType: partner
+            version: v1.3
+        reportDigest: uint64:7016687886133431967
+        chart-uri: /cv/ella-smsc-0.1.4.tgz
+        digests:
+            chart: sha256:bbd1f7e72bcc55c6129dbc27ff89fab3dd2b79eb15b001d502661214f064f639
+            package: 485e2d8d150ff2e2151a454e50cd6469bf55f09748c7279ca395de7adc02e7c5
+        lastCertifiedTimestamp: "2026-11-30T22:31:23.063749+00:00"
+        testedOpenShiftVersion: "4.23"
+        supportedOpenShiftVersions: '>=4.17'
+        webCatalogOnly: false
+    chart:
+        name: ella-smsc
+        home: https://docs.ellanetworks.com/smsc/
+        sources:
+            - https://github.com/ellanetworks/smsc
+        version: 0.1.4
+        description: Ella SMSC, an SMS service center for private 4G and 5G networks.
+        keywords:
+            - smsc
+            - sms
+            - diameter
+            - smpp
+        maintainers:
+            - name: Ella Networks
+              email: ""
+              url: https://ellanetworks.com
+        icon: https://raw.githubusercontent.com/ellanetworks/smsc/main/docs/images/logo-mark.svg
+        apiversion: v2
+        condition: ""
+        tags: ""
+        appversion: v0.1.4
+        deprecated: false
+        annotations:
+            charts.openshift.io/name: Ella SMSC
+            charts.openshift.io/provider: Ella Networks
+            charts.openshift.io/supportURL: https://github.com/ellanetworks/smsc/issues
+        kubeversion: '>=1.30.0-0'
+        dependencies: []
+        type: application
+    chart-overrides: ""
+results:
+    - check: v1.0/is-helm-v3
+      type: Mandatory
+      outcome: PASS
+      reason: API version is V2, used in Helm 3
+    - check: v1.0/signature-is-valid
+      type: Mandatory
+      outcome: SKIPPED
+      reason: 'Chart is not signed : Signature verification not required'
+    - check: v1.0/contains-test
+      type: Mandatory
+      outcome: PASS
+      reason: Chart test files exist
+    - check: v1.0/contains-values-schema
+      type: Mandatory
+      outcome: PASS
+      reason: Values schema file exist
+    - check: v1.1/has-kubeversion
+      type: Mandatory
+      outcome: PASS
+      reason: Kubernetes version specified
+    - check: v1.0/not-contain-csi-objects
+      type: Mandatory
+      outcome: PASS
+      reason: CSI objects do not exist
+    - check: v1.0/chart-testing
+      type: Mandatory
+      outcome: PASS
+      reason: Chart tests have passed
+    - check: v1.0/not-contains-crds
+      type: Mandatory
+      outcome: PASS
+      reason: Chart does not contain CRDs
+    - check: v1.0/required-annotations-present
+      type: Mandatory
+      outcome: PASS
+      reason: All required annotations present
+    - check: v1.0/has-notes
+      type: Optional
+      outcome: PASS
+      reason: Chart does contain NOTES.txt
+    - check: v1.0/has-readme
+      type: Mandatory
+      outcome: PASS
+      reason: Chart has a README
+    - check: v1.0/helm-lint
+      type: Mandatory
+      outcome: PASS
+      reason: Helm lint successful
+    - check: v1.1/images-are-certified
+      type: Mandatory
+      outcome: PASS
+      reason: |-
+        Image is Red Hat certified : registry.access.redhat.com/ubi10/ubi-minimal:10.2
+        Image is Red Hat certified : ghcr.io/ellanetworks/ella-smsc:v0.1.4-ubi
+    - check: v1.0/contains-values
+      type: Mandatory
+      outcome: PASS
+      reason: Values file exist
+
