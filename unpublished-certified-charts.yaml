@@ -2772,6 +2772,42 @@ entries:
     urls:
     - N/A
     version: 3.70.46
+  rnm:
+  - annotations:
+      artifacthub.io/category: networking
+      artifacthub.io/license: proprietary
+      charts.openshift.io/archs: x86_64
+      charts.openshift.io/digest: sha256:de125deef8d8241cbb16e0e62255ba9556a370f7c76dcf7c659aa0ee9a4f6f6b
+      charts.openshift.io/lastCertifiedTimestamp: '2026-12-08T14:08:10.955745+00:00'
+      charts.openshift.io/name: Zainar RNM
+      charts.openshift.io/provider: Zainar
+      charts.openshift.io/providerType: partner
+      charts.openshift.io/submissionTimestamp: '2026-12-08T14:56:16.186198+00:00'
+      charts.openshift.io/supportURL: https://www.zainartech.com
+      charts.openshift.io/supportedOpenShiftVersions: '>=4.14'
+      charts.openshift.io/testedOpenShiftVersion: '4.22'
+    apiVersion: v2
+    appVersion: 0.25.0
+    description: Zainar RNM with a bundled PostgreSQL + PostGIS database
+    digest: 9151916cb457efbf44ac6764e02bf1ce34562205367d1aaf5c60bc8c1c0cf715
+    home: https://www.zainartech.com
+    icon: https://gitlab.com/zainar-suite/5g/zainar-helm-charts/-/raw/main/assets/3GPP_5G_logo.png
+    keywords:
+    - 5g
+    - rnm
+    - postgis
+    - zainar
+    kubeVersion: '>=1.27.0-0'
+    maintainers:
+    - name: Zainar
+      url: https://www.zainartech.com
+    name: rnm
+    sources:
+    - https://gitlab.com/zainar-suite/5g/zainar-helm-charts
+    type: application
+    urls:
+    - N/A
+    version: 0.2.1
   smpp-server:
   - annotations:
       charts.openshift.io/archs: amd64
@@ -2939,4 +2975,4 @@ entries:
     urls:
     - N/A
     version: 5.4.0
-generated: '2026-12-08T11:51:12.455345+00:00'
+generated: '2026-12-08T14:56:16.168419+00:00'
