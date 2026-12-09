@@ -2530,6 +2530,45 @@ entries:
     urls:
     - https://github.com/openshift-helm-charts/charts/releases/download/dynamia-ai-hami-2.10.0-r5/hami-2.10.0-r5.tgz
     version: 2.10.0-r5
+  - annotations:
+      charts.openshift.io/digest: sha256:990cf2ea0a46c88ced74b71a98c938314e62877934f15e0fd2197e2376d57b79
+      charts.openshift.io/lastCertifiedTimestamp: '2026-12-09T08:19:56.380068+00:00'
+      charts.openshift.io/name: HAMi Enterprise
+      charts.openshift.io/provider: DYNAMIA INTELLIGENCE PTE. LTD
+      charts.openshift.io/providerType: partner
+      charts.openshift.io/submissionTimestamp: '2026-12-09T08:30:54.491659+00:00'
+      charts.openshift.io/supportedOpenShiftVersions: '>=4.10'
+      charts.openshift.io/testedOpenShiftVersion: '4.22'
+    apiVersion: v2
+    appVersion: 2.11.1-r0
+    description: Heterogeneous AI Computing Virtualization Middleware
+    digest: ed4bafc7cac4c5846501cef30c6a29449e743f16a093ec50e861962b4fcf0d0f
+    home: https://dynamia.ai/zh/products/hami-enterprise
+    icon: https://avatars.githubusercontent.com/u/193558905
+    keywords:
+    - hami
+    - vgpu
+    - scheduler
+    - device-plugin
+    - dynamia
+    kubeVersion: '>= 1.23.0-0'
+    maintainers:
+    - email: mengxuan.li@dynamia.ai
+      name: limengxuan
+      url: https://github.com/archlitchi
+    - email: jiahao.cai@dynamia.ai
+      name: caijiahao
+      url: https://github.com/spencercjh
+    - email: jifei.wang@dynamia.ai
+      name: wangjifei
+      url: https://github.com/fouof
+    name: hami
+    sources:
+    - https://github.com/dynamia-ai/hami-enterprise
+    type: application
+    urls:
+    - https://github.com/openshift-helm-charts/charts/releases/download/dynamia-ai-hami-2.11.1-r0/hami-2.11.1-r0.tgz
+    version: 2.11.1-r0
   harikube:
   - annotations:
       catalog.cattle.io/certified: partner
@@ -24747,4 +24786,4 @@ entries:
     urls:
     - https://github.com/openshift-helm-charts/charts/releases/download/yugabytedb-yugaware-openshift-2024.2.0/yugaware-openshift-2024.2.0.tgz
     version: 2024.2.0
-generated: '2026-12-04T22:01:40.040632+00:00'
+generated: '2026-12-09T08:30:54.313379+00:00'
