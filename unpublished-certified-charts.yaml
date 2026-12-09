@@ -1511,6 +1511,46 @@ entries:
     urls:
     - N/A
     version: 0.2.2
+  - annotations:
+      artifacthub.io/category: networking
+      artifacthub.io/license: proprietary
+      charts.openshift.io/archs: x86_64
+      charts.openshift.io/digest: sha256:26fd1c958af92b52ca0b73b57255cbc55002b5d70a40dffb2a9bd17498d04a54
+      charts.openshift.io/lastCertifiedTimestamp: '2026-12-09T20:21:22.941792+00:00'
+      charts.openshift.io/name: Zainar PEP
+      charts.openshift.io/provider: Zainar
+      charts.openshift.io/providerType: partner
+      charts.openshift.io/submissionTimestamp: '2026-12-09T20:43:08.663158+00:00'
+      charts.openshift.io/supportURL: https://www.zainartech.com
+      charts.openshift.io/supportedOpenShiftVersions: '>=4.14'
+      charts.openshift.io/testedOpenShiftVersion: '4.22'
+    apiVersion: v2
+    appVersion: 4.11.0
+    description: "ZaiNar PEP (Phy External Process) positioning dApp \u2014 SCTP server
+      for 5G UL positioning that can read TF-grid IQ from a POSIX shared-memory object
+      created by a peer on the same node"
+    digest: c1f74d9df7df4c81749c25fcc40e5755c79eff92bc8d7309d67d3c705986c6a0
+    home: https://www.zainartech.com
+    icon: https://gitlab.com/zainar-suite/5g/zainar-helm-charts/-/raw/main/assets/3GPP_5G_logo.png
+    keywords:
+    - pep
+    - positioning
+    - sctp
+    - shared-memory
+    - ran
+    - zainar
+    kubeVersion: '>=1.27.0-0'
+    maintainers:
+    - email: support@zainartech.com
+      name: ZaiNar
+      url: https://www.zainartech.com
+    name: pep
+    sources:
+    - https://gitlab.com/zainar-suite/5g/zainar-helm-charts
+    type: application
+    urls:
+    - N/A
+    version: 0.3.0
   remote-active-worker-ubi:
   - annotations:
       charts.openshift.io/digest: sha256:6aa81181b859d3a79c838dc265e38f4f840d66f13c4ee12616d7b06f07ff2a96
@@ -2993,4 +3033,4 @@ entries:
     urls:
     - N/A
     version: 5.4.0
-generated: '2026-12-08T16:43:16.976690+00:00'
+generated: '2026-12-09T20:43:08.641738+00:00'
