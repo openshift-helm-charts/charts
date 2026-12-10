@@ -3,7 +3,8 @@ chart:
   shortDescription: unknown
 providerDelivery: false
 publicPgpKey: unknown
-users: []
+users:
+- githubUsername: PrashantBtkl
 vendor:
   label: nudgebee
   name: NUDGEBEE CLOUDXP PRIVATE LIMITED
