@@ -25,15 +25,15 @@ def submission_path_matcher(
         A regular expression-compatible string with the mentioned groupings.
     """
 
-    relaxedCategoryMatcher = "\w+"
+    relaxedCategoryMatcher = r"\w+"
     strictCategoryMatcher = "partners|redhat|community"
 
     categoryMatcher = (
         strictCategoryMatcher if strict_categories else relaxedCategoryMatcher
     )
-    organizationMatcher = "[\w-]+"
-    chartMatcher = "[\w-]+"
-    versionMatcher = "[\w\.\-+]+"
+    organizationMatcher = r"[\w-]+"
+    chartMatcher = r"[\w-]+"
+    versionMatcher = r"[\w\.\-+]+"
 
     matcher = (
         rf"{base_dir}/({categoryMatcher})/({organizationMatcher})/({chartMatcher})"
