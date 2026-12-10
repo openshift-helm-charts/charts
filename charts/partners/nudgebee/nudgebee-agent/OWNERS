@@ -1,0 +1,9 @@
+chart:
+  name: nudgebee-agent
+  shortDescription: unknown
+providerDelivery: false
+publicPgpKey: unknown
+users: []
+vendor:
+  label: nudgebee
+  name: NUDGEBEE CLOUDXP PRIVATE LIMITED
