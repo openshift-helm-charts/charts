@@ -1,3 +1,16 @@
+## Development Setup
+
+Install [uv](https://docs.astral.sh/uv/getting-started/installation/), then from `scripts/`:
+
+```
+make install           # CI scripts and test dependencies, in scripts/.venv
+./.venv/bin/pytest src/
+make format lint
+```
+
+After changing dependencies in `pyproject.toml`, run `uv lock` and commit
+`uv.lock` with it; CI fails if the two disagree.
+
 ## Generating New Token for Cluster
 
 To generate a new token follow these instructions.

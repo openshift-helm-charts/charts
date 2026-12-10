@@ -137,6 +137,7 @@ jobs:
         uses: ./.github/actions/install-ci-scripts
         with:
           python-version: ${{ steps.setup-python.outputs.python-version }}
+          install-test-deps: true
 
         # Pull request numbers are included in generated chart names in E2E, so it's included
         # as an environment variable which E2E consumes.

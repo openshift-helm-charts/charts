@@ -42,7 +42,7 @@ vendor:
   label: ${vendor}
   name: ${vendor}
 """
-    secrets: E2ETestSecret = E2ETestSecret()
+    secrets: E2ETestSecret = field(default_factory=E2ETestSecret)
 
     old_cwd: str = os.getcwd()
     repo: git.Repo = git.Repo()
@@ -467,7 +467,7 @@ class ChartCertificationE2ETestSingle(ChartCertificationE2ETest):
     # chart_directory: str = ''
     uuid: str = ""
     head_sha: str = ""
-    secrets: E2ETestSecretOneShot = E2ETestSecretOneShot()
+    secrets: E2ETestSecretOneShot = field(default_factory=E2ETestSecretOneShot)
 
     def __post_init__(self) -> None:
         # unique string based on uuid.uuid4(), not using timestamp here because even
@@ -836,8 +836,9 @@ class ChartCertificationE2ETestSingle(ChartCertificationE2ETest):
 
                     self.temp_repo.git.add(report_path)
 
+        chart_names = ", ".join(f"{chart.chart_name}-{chart.chart_version}" for chart in self.test_charts)
         self.temp_repo.git.commit(
-            "-m", f"Add {self.secrets.vendor} {self.test_charts} report"
+            "-m", f"Add {self.secrets.vendor} {chart_names} report"
         )
         self.temp_repo.git.push(
             f"https://x-access-token:{self.secrets.bot_token}@github.com/{self.secrets.test_repo}",
@@ -880,8 +881,9 @@ class ChartCertificationE2ETestSingle(ChartCertificationE2ETest):
                     f"YTD: chart_type {chart.chart_type} is yet to be supported"
                 )
 
+        chart_names = ", ".join(f"{chart.chart_name}-{chart.chart_version}" for chart in self.test_charts)
         self.temp_repo.git.commit(
-            "-m", f"Adding {self.secrets.vendor} {self.test_charts} charts"
+            "-m", f"Adding {self.secrets.vendor} {chart_names} charts"
         )
 
         self.temp_repo.git.push(
