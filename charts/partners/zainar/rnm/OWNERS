@@ -1,6 +1,6 @@
 chart:
   name: rnm
-  shortDescription: Helm chart for Zainar RNM
+  shortDescription: 'Helm chart for Zainar RNM '
 providerDelivery: true
 publicPgpKey: unknown
 users:
