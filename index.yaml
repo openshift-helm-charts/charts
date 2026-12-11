@@ -7133,6 +7133,51 @@ entries:
     urls:
     - https://github.com/rhm-samples/edge-helm-charts/blob/master/nodered-chart-0.0.3.tgz?raw=true
     version: 0.0.3
+  nudgebee-agent:
+  - annotations:
+      artifacthub.io/license: Apache-2.0
+      artifacthub.io/links: "- name: Documentation\n  url: https://docs.nudgebee.com/docs/installation/agent/installation/\n-
+        name: Source\n  url: https://github.com/nudgebee/k8s-agent\n"
+      charts.openshift.io/digest: sha256:69157425bea768cfbd54f3d3a293f06ea2be1f8c693b94b6e3485465b03e30fa
+      charts.openshift.io/lastCertifiedTimestamp: '2026-12-11T06:37:31.694779+00:00'
+      charts.openshift.io/name: NudgeBee Agent
+      charts.openshift.io/provider: NUDGEBEE CLOUDXP PRIVATE LIMITED
+      charts.openshift.io/providerType: partner
+      charts.openshift.io/submissionTimestamp: '2026-12-11T06:43:04.425871+00:00'
+      charts.openshift.io/supportedOpenShiftVersions: '>=4.11'
+      charts.openshift.io/testedOpenShiftVersion: '4.22'
+    apiVersion: v2
+    appVersion: 0.1.33
+    dependencies:
+    - condition: opentelemetry-collector.enabled
+      name: opentelemetry-collector
+      repository: https://open-telemetry.github.io/opentelemetry-helm-charts
+      version: 0.171.1
+    description: "NudgeBee Kubernetes agent \u2014 connects your cluster to the NudgeBee
+      backend for observability, cost, and incident automation."
+    digest: 6e0f34073408fd0e7c7fd8fa6999b6f04642fb46c0e4e1b2eb93fa2ce4d0756a
+    home: https://github.com/nudgebee/k8s-agent
+    icon: https://nudgebee-documents.s3.amazonaws.com/images/Nudgebee-logo.png
+    keywords:
+    - kubernetes
+    - observability
+    - opentelemetry
+    - monitoring
+    - clickhouse
+    - kubewatch
+    - sre
+    kubeVersion: '>=1.24.0-0'
+    maintainers:
+    - email: support@nudgebee.com
+      name: NudgeBee
+      url: https://nudgebee.com
+    name: nudgebee-agent
+    sources:
+    - https://github.com/nudgebee/k8s-agent
+    type: application
+    urls:
+    - https://github.com/openshift-helm-charts/charts/releases/download/nudgebee-nudgebee-agent-0.1.33/nudgebee-agent-0.1.33.tgz
+    version: 0.1.33
   openbao:
   - annotations:
       artifacthub.io/changes: "- kind: changed\n  description: |\n    docs: Update
@@ -24786,4 +24831,4 @@ entries:
     urls:
     - https://github.com/openshift-helm-charts/charts/releases/download/yugabytedb-yugaware-openshift-2024.2.0/yugaware-openshift-2024.2.0.tgz
     version: 2024.2.0
-generated: '2026-12-09T08:30:54.313379+00:00'
+generated: '2026-12-11T06:43:04.284624+00:00'
