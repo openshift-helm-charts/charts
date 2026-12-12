@@ -1,0 +1,9 @@
+chart:
+  name: nightingale
+  shortDescription: Nightingale evaluates alert rules against metrics, logs and SQL data sources and routes notifications to on-call teams.
+publicPgpKey: null
+users:
+  - githubUsername: 710leo
+vendor:
+  label: n9e
+  name: n9e
