@@ -1,0 +1,9 @@
+chart:
+  name: nightingale
+  shortDescription: Open-Source Alerting for Your Existing Stack. Manage alert rules across metrics, logs and SQL data sources on Kubernetes.
+publicPgpKey: null
+users:
+  - githubUsername: 710leo
+vendor:
+  label: n9e
+  name: n9e
