@@ -1,6 +1,6 @@
 chart:
   name: nightingale
-  shortDescription: Nightingale evaluates alert rules against metrics, logs and SQL data sources and routes notifications to on-call teams.
+  shortDescription: Open-Source Alerting for Your Existing Stack. Manage alert rules across metrics, logs and SQL data sources on Kubernetes.
 publicPgpKey: null
 users:
   - githubUsername: 710leo
