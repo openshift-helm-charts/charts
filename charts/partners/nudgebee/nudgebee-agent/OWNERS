@@ -1,0 +1,11 @@
+chart:
+  name: nudgebee-agent
+  shortDescription: Helm chart that installs the NudgeBee Agent on a Kubernetes or
+    Red Hat OpenShift cluster.
+providerDelivery: false
+publicPgpKey: unknown
+users:
+- githubUsername: PrashantBtkl
+vendor:
+  label: nudgebee
+  name: NUDGEBEE CLOUDXP PRIVATE LIMITED

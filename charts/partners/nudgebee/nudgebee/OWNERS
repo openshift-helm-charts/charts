@@ -1,0 +1,11 @@
+chart:
+  name: nudgebee
+  shortDescription: Enterprise edition of NudgeBee, a self-hosted agentic AI SRE platform,
+    installed with Helm.
+providerDelivery: true
+publicPgpKey: unknown
+users:
+- githubUsername: PrashantBtkl
+vendor:
+  label: nudgebee
+  name: NUDGEBEE CLOUDXP PRIVATE LIMITED
