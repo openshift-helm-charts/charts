@@ -1,0 +1,190 @@
+apiversion: v1
+kind: verify-report
+metadata:
+    tool:
+        verifier-version: 1.16.2
+        profile:
+            VendorType: partner
+            version: v1.3
+        reportDigest: uint64:13786880670117788430
+        chart-uri: N/A
+        digests:
+            chart: sha256:cebee33eded41af9524652a2cff8aa6f00068bbff62a0ed4b9e8fa8b5b9bb5eb
+            package: e4409757eb25bdf284d85cbca648a22999e08eb516dbea8edd352d5a351769c8
+        lastCertifiedTimestamp: "2026-12-15T18:12:19.87671+00:00"
+        testedOpenShiftVersion: "4.22"
+        supportedOpenShiftVersions: '>=4.14'
+        webCatalogOnly: true
+    chart:
+        name: nudgebee
+        home: https://nudgebee.com
+        sources:
+            - https://github.com/nudgebee/nudgebee
+        version: 1.18.0-rc.5
+        description: Nudgebee control plane and the agent that connects the cluster hosting it.
+        keywords:
+            - nudgebee
+            - observability
+            - kubernetes
+        maintainers: []
+        icon: ""
+        apiversion: v2
+        condition: ""
+        tags: ""
+        appversion: 1.18.0-rc.5
+        deprecated: false
+        annotations:
+            charts.openshift.io/name: Nudgebee
+            charts.openshift.io/provider: Nudgebee
+            charts.openshift.io/supportedOpenShiftVersions: '>=4.14'
+        kubeversion: '>=1.27.0-0'
+        dependencies:
+            - name: clickhouse
+              version: 4.1.14
+              repository: oci://registry-1.docker.io/bitnamicharts
+              condition: clickhouse.enabled
+            - name: services-server
+              version: 0.1.0
+              repository: file://../services-server/
+            - name: k8s-collector
+              version: "0.1"
+              repository: file://../k8s-collector/
+            - name: relay-server
+              version: 0.1.0
+              repository: file://../relay-server/
+            - name: notifications
+              version: 0.1.0
+              repository: file://../notifications/
+              condition: notifications.enabled
+            - name: ticket-server
+              version: 0.1.0
+              repository: file://../ticket-server/
+              condition: ticket-server.enabled
+            - name: ml-k8s-server
+              version: "0.1"
+              repository: file://../ml-k8s-server/
+              condition: ml-k8s-server.enabled
+            - name: app
+              version: "0.1"
+              repository: file://../app/
+            - name: llm-server
+              version: "0.1"
+              repository: file://../llm-server/
+              condition: llm-server.enabled
+            - name: rag-server
+              version: "0.1"
+              repository: file://../rag-server/
+              condition: rag-server.enabled
+            - name: cloud-collector-server
+              version: "0.1"
+              repository: file://../cloud-collector-server/
+              condition: cloud-collector-server.enabled
+            - name: nudgebee-qdrant-server
+              version: 1.0.0
+              repository: file://../nudgebee-qdrant-server/
+              condition: nudgebee-qdrant-server.enabled
+            - name: temporal
+              version: 1.6.0
+              repository: https://go.temporal.io/helm-charts
+              condition: temporal.enabled
+            - name: workflow-server
+              version: 0.1.0
+              repository: file://../workflow-server/
+              condition: workflow-server.enabled
+            - name: cost-server
+              version: 0.1.0
+              repository: file://../cost-server/
+              condition: cost-server.enabled
+            - name: llm-gateway
+              version: 0.1.0
+              repository: file://../llm-gateway/
+              condition: llm-gateway.enabled
+            - name: nudgebee-agent
+              version: ~0.1.20
+              repository: https://nudgebee.github.io/k8s-agent/
+              condition: agent.enabled
+        type: application
+    chart-overrides: ""
+results:
+    - check: v1.0/helm-lint
+      type: Mandatory
+      outcome: PASS
+      reason: Helm lint successful
+    - check: v1.1/images-are-certified
+      type: Mandatory
+      outcome: PASS
+      reason: |-
+        Image is Red Hat certified : registry.nudgebee.com/nudgebee-ml-k8s-server:2026-12-15T09-28-26_186fa71ded1daee0dec00871f13bfe16bf21fe00
+        Image is Red Hat certified : ghcr.io/nudgebee/temporal-server:1.31.4-nb3-20261212-145
+        Image is Red Hat certified : registry.nudgebee.com/nudgebee-ticket-server:2026-12-14T12-56-12_596e87b1efbeea122a4f45673849008f3ff83e54
+        Image certification skipped : registry.redhat.io/rhel9/postgresql-16:1-1796911014
+        Image is Red Hat certified : registry.nudgebee.com/nudgebee-notifications:2026-12-10T16-37-41_6fd54ed99b21d3c385588f75b0e86b1a4c6145fb
+        Image is Red Hat certified : registry.nudgebee.com/nudgebee-workflow-server:2026-12-14T12-54-40_596e87b1efbeea122a4f45673849008f3ff83e54
+        Image is Red Hat certified : ghcr.io/nudgebee/qdrant:v1.19.2-nb2-20261212-145
+        Image is Red Hat certified : registry.access.redhat.com/hi/rabbitmq:4.2.9-1794278677
+        Image is Red Hat certified : ghcr.io/nudgebee/temporal-admin-tools:1.31.4-nb2-20261212-145
+        Image is Red Hat certified : registry.access.redhat.com/ubi9/ubi-minimal:9.8-1794186349
+        Image is Red Hat certified : registry.nudgebee.com/nudgebee-cloud-collector-server:2026-12-14T13-00-40_596e87b1efbeea122a4f45673849008f3ff83e54
+        Image is Red Hat certified : ghcr.io/nudgebee/kubewatch:2.14.1-nb.5
+        Image is Red Hat certified : ghcr.io/nudgebee/nudgebee-agent:2026-12-10T16-44-54_4cd81c800465e15149ee3b9a2f2e745e57987a6c
+        Image is Red Hat certified : registry.nudgebee.com/nudgebee-rag-server:2026-12-15T09-28-13_186fa71ded1daee0dec00871f13bfe16bf21fe00
+        Image is Red Hat certified : registry.nudgebee.com/nudgebee-services-server:2026-12-15T07-35-31_a2c7bd8855856a38bdc023e50dfb130208888890
+        Image certification skipped : registry.redhat.io/rhel9/redis-7:1-1796900674
+        Image is Red Hat certified : registry.nudgebee.com/nudgebee-migration:20261214125329-596e87b1
+        Image is Red Hat certified : registry.nudgebee.com/nudgebee-app:2026-12-15T09-28-10_186fa71ded1daee0dec00871f13bfe16bf21fe00
+        Image is Red Hat certified : registry.access.redhat.com/ubi9/nginx-126:1-1796906318
+        Image is Red Hat certified : registry.nudgebee.com/nudgebee-cost-server:2026-12-14T12-56-19_596e87b1efbeea122a4f45673849008f3ff83e54
+        Image is Red Hat certified : registry.nudgebee.com/nudgebee-k8s-collector:2026-12-15T09-28-08_186fa71ded1daee0dec00871f13bfe16bf21fe00
+        Image is Red Hat certified : registry.nudgebee.com/nudgebee-llm-server:2026-12-14T12-56-02_596e87b1efbeea122a4f45673849008f3ff83e54
+        Image is Red Hat certified : registry.nudgebee.com/nudgebee-relay-server:2026-12-15T11-21-59_186fa71ded1daee0dec00871f13bfe16bf21fe00
+        Image certification skipped : registry.redhat.io/openshift4/ose-cli-rhel9:v4.22.0-202611031655.p2.ga726d94.assembly.stream.el9
+        Image is Red Hat certified : registry.nudgebee.com/nudgebee-llm-gateway-server:2026-12-14T16-30-30_596e87b1efbeea122a4f45673849008f3ff83e54
+    - check: v1.0/chart-testing
+      type: Mandatory
+      outcome: PASS
+      reason: Chart tests have passed
+    - check: v1.0/contains-values-schema
+      type: Mandatory
+      outcome: PASS
+      reason: Values schema file exist
+    - check: v1.0/contains-values
+      type: Mandatory
+      outcome: PASS
+      reason: Values file exist
+    - check: v1.0/not-contain-csi-objects
+      type: Mandatory
+      outcome: PASS
+      reason: CSI objects do not exist
+    - check: v1.0/not-contains-crds
+      type: Mandatory
+      outcome: PASS
+      reason: Chart does not contain CRDs
+    - check: v1.0/signature-is-valid
+      type: Mandatory
+      outcome: SKIPPED
+      reason: 'Chart is not signed : Signature verification not required'
+    - check: v1.0/contains-test
+      type: Mandatory
+      outcome: PASS
+      reason: Chart test files exist
+    - check: v1.0/has-readme
+      type: Mandatory
+      outcome: PASS
+      reason: Chart has a README
+    - check: v1.0/is-helm-v3
+      type: Mandatory
+      outcome: PASS
+      reason: API version is V2, used in Helm 3
+    - check: v1.0/required-annotations-present
+      type: Mandatory
+      outcome: PASS
+      reason: All required annotations present
+    - check: v1.1/has-kubeversion
+      type: Mandatory
+      outcome: PASS
+      reason: Kubernetes version specified
+    - check: v1.0/has-notes
+      type: Optional
+      outcome: PASS
+      reason: Chart does contain NOTES.txt
+
