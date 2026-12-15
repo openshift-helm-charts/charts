@@ -2923,6 +2923,24 @@ entries:
     urls:
     - N/A
     version: 3.70.47
+  - annotations:
+      charts.openshift.io/digest: sha256:d26044b2d009617a88c7ee4af0d73bdcbfef06e8b45c644282a0f48f49e5dd5f
+      charts.openshift.io/lastCertifiedTimestamp: '2026-12-15T21:11:54.84202+00:00'
+      charts.openshift.io/name: Remote Active Testing Worker
+      charts.openshift.io/providerType: partner
+      charts.openshift.io/submissionTimestamp: '2026-12-15T21:19:44.159312+00:00'
+      charts.openshift.io/supportedOpenShiftVersions: '>=4.1'
+      charts.openshift.io/testedOpenShiftVersion: '4.14'
+    apiVersion: v2
+    appVersion: 3.70.48-ubi
+    description: Active Worker Helm Chart for remote active worker deployments
+    digest: 15c20f4e86d15c7b845cd45366ff5e3b50008caa104329fa4e265587ef93855f
+    kubeVersion: '>=1.0.0-0'
+    name: remote-active-worker-ubi
+    type: application
+    urls:
+    - N/A
+    version: 3.70.48
   rnm:
   - annotations:
       artifacthub.io/category: networking
@@ -3126,4 +3144,4 @@ entries:
     urls:
     - N/A
     version: 5.4.0
-generated: '2026-12-15T18:16:00.669148+00:00'
+generated: '2026-12-15T21:19:44.144669+00:00'
