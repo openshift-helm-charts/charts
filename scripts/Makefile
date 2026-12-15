@@ -1,12 +1,9 @@
-PY_BIN ?= python3
+# Keep in sync with .github/actions/setup-python, which CI uses instead.
+export UV_PYTHON ?= 3.12
 
-# The virtualenv containing code style tools.
-VENV_CODESTYLE = venv.codestyle
-VENV_CODESTYLE_BIN = $(VENV_CODESTYLE)/bin
-
-# The virtualenv containing our CI scripts
-VENV_TOOLS = venv.tools
-VENV_TOOLS_BIN = $(VENV_TOOLS)/bin
+# Separate from .venv: syncing only the lint group there would uninstall the project.
+VENV_LINT = venv.lint
+VENV_LINT_BIN = $(VENV_LINT)/bin
 
 # This is what we pass to git ls-files.
 LS_FILES_INPUT_STR ?= 'src/*.py'
@@ -20,37 +17,22 @@ default: format lint
 ci.format: format
 	git diff --exit-code
 
-venv.codestyle:
-	$(MAKE) venv.codestyle.always-reinstall
+.PHONY: install
+install:
+	uv sync --locked --group test
 
-# This target will always install the codestyle venv.
-# Useful for development cases.
-.PHONY: venv.codestyle.always-reinstall
-venv.codestyle.always-reinstall:
-	$(PY_BIN) -m venv $(VENV_CODESTYLE)
-	./$(VENV_CODESTYLE_BIN)/pip install --upgrade \
-		black \
-		ruff
+.PHONY: install.lint
+install.lint:
+	UV_PROJECT_ENVIRONMENT=$(VENV_LINT) uv sync --locked --only-group lint
 
 .PHONY: format
-format: venv.codestyle
-	./$(VENV_CODESTYLE_BIN)/black \
+format: install.lint
+	./$(VENV_LINT_BIN)/black \
 		--verbose \
 		$$(git ls-files $(LS_FILES_INPUT_STR))
 
 .PHONY: lint
-lint: venv.codestyle
-	./$(VENV_CODESTYLE_BIN)/ruff \
+lint: install.lint
+	./$(VENV_LINT_BIN)/ruff \
 		check \
 		$$(git ls-files $(LS_FILES_INPUT_STR))
-
-venv.tools:
-	$(MAKE) venv.tools.always-reinstall
-
-# This target will always install the tools at the venv.
-# Useful for development cases.
-.PHONY: venv.tools.always-reinstall
-venv.tools.always-reinstall:
-	$(PY_BIN) -m venv $(VENV_TOOLS)
-	./$(VENV_TOOLS_BIN)/pip install -r requirements.txt
-	./$(VENV_TOOLS_BIN)/pip install .
