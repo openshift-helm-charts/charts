@@ -10,6 +10,11 @@ users:
 - githubUsername: spuru9
 - githubUsername: abhijeet2096-confluent
 - githubUsername: vsantwana
+- githubUsername: dalelane
+- githubUsername: nictownsend
+- githubUsername: paras-negi-flink
+- githubUsername: jeena95
+- githubUsername: lajith2006
 vendor:
   label: confluentinc
   name: Confluent
