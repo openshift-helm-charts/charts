@@ -1,0 +1,12 @@
+chart:
+  name: netbird
+  shortDescription: unknown
+providerDelivery: false
+publicPgpKey: unknown
+users:
+- githubUsername: mlsmaycon
+- githubUsername: jnfrati
+- githubUsername: braginini
+vendor:
+  label: netbirdio
+  name: NetBird GmbH
