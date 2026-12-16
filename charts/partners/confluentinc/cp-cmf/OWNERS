@@ -9,6 +9,7 @@ users:
 - githubUsername: milindl
 - githubUsername: spuru9
 - githubUsername: abhijeet2096-confluent
+- githubUsername: vsantwana
 vendor:
   label: confluentinc
   name: Confluent
