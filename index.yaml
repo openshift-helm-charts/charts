@@ -7127,6 +7127,27 @@ entries:
     urls:
     - https://github.com/openshift-helm-charts/charts/releases/download/nabstract-nef-nabstract-2.2.46/nef-nabstract-2.2.46.tgz
     version: 2.2.46
+  netbird:
+  - annotations:
+      charts.openshift.io/digest: sha256:12bcea88ffe66b12883e47e8ea8986ada27e713d2543583733a84f43687de53c
+      charts.openshift.io/lastCertifiedTimestamp: '2026-12-21T11:06:57.045348+00:00'
+      charts.openshift.io/name: NetBird
+      charts.openshift.io/provider: NetBird GmbH
+      charts.openshift.io/providerType: partner
+      charts.openshift.io/submissionTimestamp: '2026-12-21T11:18:08.752765+00:00'
+      charts.openshift.io/supportedOpenShiftVersions: '>=4.11'
+      charts.openshift.io/testedOpenShiftVersion: '4.17'
+    apiVersion: v2
+    appVersion: 0.85.2
+    description: NetBird VPN management platform
+    digest: a7c4ef2b3b0fa4ad959d4c3ee275bfdfdb5ff30db4ee3c3da3b8d8be94d0857d
+    icon: https://images.crunchbase.com/image/upload/c_pad,h_256,w_256,f_auto,q_auto:eco,dpr_1/kuu5tm1wt09ztp6ctlag
+    kubeVersion: '>=1.24.0-0'
+    name: netbird
+    type: application
+    urls:
+    - https://github.com/netbirdio/helms/releases/download/netbird-v2.0.1/netbird-2.0.1.tgz
+    version: 2.0.1
   nfvri:
   - annotations:
       charts.openshift.io/digest: sha256:590d7a20414c751498c355163f48bf312481726fc617f9a034bbcd682e802477
@@ -25486,4 +25507,4 @@ entries:
     urls:
     - https://github.com/openshift-helm-charts/charts/releases/download/yugabytedb-yugaware-openshift-2024.2.0/yugaware-openshift-2024.2.0.tgz
     version: 2024.2.0
-generated: '2026-12-21T03:28:33.687826+00:00'
+generated: '2026-12-21T11:18:08.611824+00:00'
