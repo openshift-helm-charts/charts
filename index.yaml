@@ -5034,33 +5034,6 @@ entries:
     urls:
     - https://github.com/openshift-helm-charts/charts/releases/download/infinispan-infinispan-0.9.0/infinispan-0.9.0.tgz
     version: 0.9.0
-  - annotations:
-      charts.openshift.io/digest: sha256:232231767b25e74465e31ca7072ceda42f6c6c0d238fb27a154b75c39a376374
-      charts.openshift.io/lastCertifiedTimestamp: '2026-12-21T14:32:54.519829+00:00'
-      charts.openshift.io/name: Infinispan
-      charts.openshift.io/provider: Infinispan
-      charts.openshift.io/providerType: community
-      charts.openshift.io/submissionTimestamp: '2026-12-21T14:34:23.746582+00:00'
-      charts.openshift.io/supportedOpenShiftVersions: '>=4.8'
-      charts.openshift.io/testedOpenShiftVersion: '4.23'
-    apiVersion: v2
-    appVersion: '16.3'
-    description: A Helm chart that lets you build and deploy Infinispan clusters.
-    digest: 25137146fab71ca83bb051dc921a9a1d5c59f9d5193b5a0e44801c3c249cc8d3
-    home: https://infinispan.org/
-    icon: https://design.jboss.org/infinispan/logo/final/PNG/infinispan_icon_rgb_lightbluewhite_256px.png
-    kubeVersion: '>= 1.21.0-0'
-    maintainers:
-    - name: Infinispan
-      url: https://infinispan.org/
-    name: infinispan
-    sources:
-    - https://github.com/infinispan/infinispan
-    - https://github.com/infinispan/infinispan-helm-charts
-    type: application
-    urls:
-    - https://github.com/openshift-helm-charts/charts/releases/download/infinispan-infinispan-0.10.0/infinispan-0.10.0.tgz
-    version: 0.10.0
   jamaibase:
   - annotations:
       charts.openshift.io/digest: sha256:bf48eb1181fa2e34065e54fcb3bfe69d59d63eacfd172c52d0193cb27e3e0424
@@ -6376,6 +6349,45 @@ entries:
     urls:
     - https://maximilianopizarro.github.io/mattermost-helm/mattermost-team-edition-6.6.83.tgz
     version: 6.6.83
+  - annotations:
+      charts.openshift.io/digest: sha256:d0aa4c9fa50304435829573b9cd05815aee8e38354961ae28e397c1440018a5c
+      charts.openshift.io/lastCertifiedTimestamp: '2026-12-14T15:31:46.663327+00:00'
+      charts.openshift.io/name: mattermost
+      charts.openshift.io/providerType: community
+      charts.openshift.io/submissionTimestamp: '2026-12-21T14:35:53.705020+00:00'
+      charts.openshift.io/supportedOpenShiftVersions: '>=4.7'
+      charts.openshift.io/testedOpenShiftVersion: '5.0'
+    apiVersion: v2
+    appVersion: 10.11.26
+    dependencies:
+    - condition: mysql.enabled
+      name: mysql
+      repository: https://charts.helm.sh/stable
+      version: 1.6.4
+    description: Mattermost Team Edition is an open-source, self-hosted messaging
+      platform for teams. It offers a free, community-driven solution for secure,
+      private collaboration. Features include group and direct messaging, file sharing,
+      and powerful search, giving your team a modern communication hub.
+    digest: 7bb8820da8233b0ea40df70d0190e22768f201cbdef151f99a29ecb9e2e156c5
+    home: https://mattermost.com
+    icon: https://user-images.githubusercontent.com/7205829/137170381-fe86eef0-bccc-4fdd-8e92-b258884ebdd7.png
+    keywords:
+    - mattermost
+    - communication
+    - team collaboration
+    kubeVersion: '>=1.20.0'
+    maintainers:
+    - email: maximiliano.pizarro.5@gmail.com
+      name: Maximiliano Pizarro
+      url: http://www.linkedin.com/in/maximiliano-gregorio-pizarro-consultor-it
+    name: mattermost-team-edition
+    sources:
+    - https://github.com/mattermost/mattermost-server
+    - https://github.com/mattermost/mattermost-helm
+    type: application
+    urls:
+    - https://maximilianopizarro.github.io/mattermost-helm/mattermost-team-edition-6.6.84.tgz
+    version: 6.6.84
   model-server-sample:
   - annotations:
       charts.openshift.io/digest: sha256:e9aada8de77b6588a67292ecbfd488d141c77383e9f7bf5f0840969805d10dd2
@@ -25534,4 +25546,4 @@ entries:
     urls:
     - https://github.com/openshift-helm-charts/charts/releases/download/yugabytedb-yugaware-openshift-2024.2.0/yugaware-openshift-2024.2.0.tgz
     version: 2024.2.0
-generated: '2026-12-21T14:34:23.595646+00:00'
+generated: '2026-12-21T14:35:53.561970+00:00'
