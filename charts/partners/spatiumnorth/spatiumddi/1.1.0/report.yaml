@@ -1,0 +1,148 @@
+apiversion: v1
+kind: verify-report
+metadata:
+    tool:
+        verifier-version: 1.16.2
+        profile:
+            VendorType: partner
+            version: v1.3
+        reportDigest: uint64:9472252247499375404
+        chart-uri: /charts/spatiumddi-1.1.0.tgz
+        digests:
+            chart: sha256:d304c6df5bcf5de9212f40b972963a4915a7721bdad8f2fd1116752a20a682a9
+            package: 3b58b099cbd6e01f140f90c66768a0dacd5cc6a5071fa161c17e0cf55d8711ca
+        lastCertifiedTimestamp: "2026-12-21T03:20:09.086989+00:00"
+        testedOpenShiftVersion: "4.22"
+        supportedOpenShiftVersions: '>=4.18'
+        webCatalogOnly: false
+    chart:
+        name: spatiumddi
+        home: https://www.spatiumddi.com/
+        sources:
+            - https://github.com/spatiumnorth
+        version: 1.1.0
+        description: SpatiumDDI — all-in-one DDI (DNS, DHCP, IPAM) control plane + optional managed service agents
+        keywords:
+            - ipam
+            - dns
+            - dhcp
+            - ddi
+            - networking
+        maintainers:
+            - name: SpatiumDDI Contributors
+              email: ""
+              url: https://github.com/spatiumnorth/spatiumddi
+        icon: https://www.spatiumddi.com/assets/logo-icon.svg
+        apiversion: v2
+        condition: ""
+        tags: ""
+        appversion: 1.1.0
+        deprecated: false
+        annotations:
+            artifacthub.io/changes: |
+                - kind: changed
+                  description: "See the release notes for 1.1.0"
+                  links:
+                    - name: Release notes
+                      url: https://github.com/spatiumnorth/spatiumddi/releases/tag/1.1.0
+            artifacthub.io/images: |
+                - name: spatiumddi-api
+                  image: ghcr.io/spatiumnorth/spatiumddi-api:1.1.0
+                - name: spatiumddi-frontend
+                  image: ghcr.io/spatiumnorth/spatiumddi-frontend:1.1.0
+                - name: dns-bind9
+                  image: ghcr.io/spatiumnorth/dns-bind9:1.1.0
+                - name: dns-powerdns
+                  image: ghcr.io/spatiumnorth/dns-powerdns:1.1.0
+                - name: dns-technitium
+                  image: ghcr.io/spatiumnorth/dns-technitium:1.1.0
+                - name: dns-dnsdist
+                  image: ghcr.io/spatiumnorth/dns-dnsdist:1.1.0
+                - name: dhcp-kea
+                  image: ghcr.io/spatiumnorth/dhcp-kea:1.1.0
+                - name: spatium-supervisor
+                  image: ghcr.io/spatiumnorth/spatium-supervisor:1.1.0
+                - name: looking-glass
+                  image: ghcr.io/spatiumnorth/looking-glass:1.1.0
+            artifacthub.io/license: Apache-2.0
+            artifacthub.io/links: |
+                - name: Documentation
+                  url: https://www.spatiumddi.com/
+                - name: Source
+                  url: https://github.com/spatiumnorth/spatiumddi
+                - name: Support
+                  url: https://github.com/spatiumnorth/spatiumddi/issues
+            artifacthub.io/prerelease: "false"
+            charts.openshift.io/archs: x86_64
+            charts.openshift.io/name: SpatiumDDI
+            charts.openshift.io/provider: Spatium North Inc.
+            charts.openshift.io/providerType: partner
+            charts.openshift.io/supportURL: https://github.com/spatiumnorth/spatiumddi/issues
+        kubeversion: '>=1.31.0-0'
+        dependencies: []
+        type: application
+    chart-overrides: ""
+results:
+    - check: v1.1/has-kubeversion
+      type: Mandatory
+      outcome: PASS
+      reason: Kubernetes version specified
+    - check: v1.0/helm-lint
+      type: Mandatory
+      outcome: PASS
+      reason: Helm lint successful
+    - check: v1.0/is-helm-v3
+      type: Mandatory
+      outcome: PASS
+      reason: API version is V2, used in Helm 3
+    - check: v1.0/not-contains-crds
+      type: Mandatory
+      outcome: PASS
+      reason: Chart does not contain CRDs
+    - check: v1.0/chart-testing
+      type: Mandatory
+      outcome: PASS
+      reason: Chart tests have passed
+    - check: v1.0/contains-values-schema
+      type: Mandatory
+      outcome: PASS
+      reason: Values schema file exist
+    - check: v1.0/has-readme
+      type: Mandatory
+      outcome: PASS
+      reason: Chart has a README
+    - check: v1.0/has-notes
+      type: Optional
+      outcome: PASS
+      reason: Chart does contain NOTES.txt
+    - check: v1.1/images-are-certified
+      type: Mandatory
+      outcome: PASS
+      reason: |-
+        Image certification skipped : registry.redhat.io/rhel9/postgresql-16:9.8-1793252703
+        Image certification skipped : registry.redhat.io/rhel9/redis-7:9.8-1793253232
+        Image is Red Hat certified : ghcr.io/spatiumnorth/spatiumddi-api:1.1.0-ubi
+        Image is Red Hat certified : ghcr.io/spatiumnorth/spatiumddi-frontend:1.1.0-ubi
+        Image is Red Hat certified : ghcr.io/spatiumnorth/dhcp-kea:1.1.0-ubi
+        Image is Red Hat certified : ghcr.io/spatiumnorth/dns-bind9:1.1.0-ubi
+    - check: v1.0/not-contain-csi-objects
+      type: Mandatory
+      outcome: PASS
+      reason: CSI objects do not exist
+    - check: v1.0/required-annotations-present
+      type: Mandatory
+      outcome: PASS
+      reason: All required annotations present
+    - check: v1.0/signature-is-valid
+      type: Mandatory
+      outcome: SKIPPED
+      reason: 'Chart is not signed : Signature verification not required'
+    - check: v1.0/contains-test
+      type: Mandatory
+      outcome: PASS
+      reason: Chart test files exist
+    - check: v1.0/contains-values
+      type: Mandatory
+      outcome: PASS
+      reason: Values file exist
+
