@@ -14984,6 +14984,41 @@ entries:
     urls:
     - https://github.com/openshift-helm-charts/charts/releases/download/redhat-redhat-developer-hub-must-gather-1.10.10/redhat-developer-hub-must-gather-1.10.10.tgz
     version: 1.10.10
+  - annotations:
+      charts.openshift.io/archs: x86_64
+      charts.openshift.io/digest: sha256:cdb59761632597638879a56ccc73a9ff469365b7c0002dcb17401d000bdb21f7
+      charts.openshift.io/lastCertifiedTimestamp: '2026-12-22T18:05:39.36542+00:00'
+      charts.openshift.io/name: Red Hat Developer Hub Must Gather
+      charts.openshift.io/provider: Red Hat
+      charts.openshift.io/providerType: community
+      charts.openshift.io/submissionTimestamp: '2026-12-22T18:07:41.122590+00:00'
+      charts.openshift.io/supportURL: https://access.redhat.com/support
+      charts.openshift.io/supportedOpenShiftVersions: '>=4.14'
+      charts.openshift.io/testedOpenShiftVersion: N/A
+    apiVersion: v2
+    appVersion: 2.1.1
+    description: 'A Helm chart for running the RHDH Must-Gather diagnostic tool on
+      Kubernetes '
+    digest: b6129bdf6262a77f55549c184edb5f23b65db9287653320fdbfaaed0b767260a
+    home: https://github.com/redhat-developer/rhdh-must-gather
+    keywords:
+    - rhdh
+    - red-hat-developer-hub
+    - backstage
+    - diagnostics
+    - must-gather
+    - troubleshooting
+    kubeVersion: '>= 1.27.0-0'
+    maintainers:
+    - name: Red Hat
+      url: https://redhat.com
+    name: redhat-developer-hub-must-gather
+    sources:
+    - https://github.com/redhat-developer/rhdh-must-gather
+    type: application
+    urls:
+    - https://github.com/openshift-helm-charts/charts/releases/download/redhat-redhat-developer-hub-must-gather-2.1.1/redhat-developer-hub-must-gather-2.1.1.tgz
+    version: 2.1.1
   redhat-developer-hub-orchestrator-infra:
   - annotations:
       charts.openshift.io/digest: sha256:61f974912dce40329bc0c0157139033d553fd0421145fd8ec5db51ad38694d60
@@ -15909,34 +15944,6 @@ entries:
     urls:
     - https://github.com/openshift-helm-charts/charts/releases/download/redhat-redhat-developer-hub-orchestrator-infra-1.10.9/redhat-developer-hub-orchestrator-infra-1.10.9.tgz
     version: 1.10.9
-  - annotations:
-      charts.openshift.io/digest: sha256:7ac8d76d96f858d02575b18ed77d8a31837e666ba6aa66a8e11181919a8a83cc
-      charts.openshift.io/lastCertifiedTimestamp: '2026-12-22T18:04:59.343488+00:00'
-      charts.openshift.io/name: Orchestrator Infrastructure for Red Hat Developer
-        Hub
-      charts.openshift.io/provider: Red Hat
-      charts.openshift.io/providerType: community
-      charts.openshift.io/submissionTimestamp: '2026-12-22T18:06:30.380711+00:00'
-      charts.openshift.io/supportURL: https://issues.redhat.com/browse/RHIDP
-      charts.openshift.io/supportedOpenShiftVersions: '>=4.12'
-      charts.openshift.io/testedOpenShiftVersion: N/A
-    apiVersion: v2
-    description: Helm chart to deploy the Orchestrator solution's required infrastructure
-      suite on OpenShift, including OpenShift Serverless Operator and OpenShift Serverless
-      Logic Operator, both required to configure Red Hat Developer Hub to use the
-      Orchestrator.
-    digest: 63826e6fb7c14ed8d0de96e0773e61c1414f1202e50921e4b85ce439a47dbe52
-    kubeVersion: '>= 1.25.0-0'
-    maintainers:
-    - name: Red Hat Developer Hub Team
-      url: https://github.com/redhat-developer/rhdh-chart
-    name: redhat-developer-hub-orchestrator-infra
-    sources:
-    - https://github.com/redhat-developer/rhdh-chart
-    type: application
-    urls:
-    - https://github.com/openshift-helm-charts/charts/releases/download/redhat-redhat-developer-hub-orchestrator-infra-2.1.1/redhat-developer-hub-orchestrator-infra-2.1.1.tgz
-    version: 2.1.1
   redhat-dotnet:
   - annotations:
       charts.openshift.io/certifiedOpenShiftVersions: '4.7'
@@ -25695,4 +25702,4 @@ entries:
     urls:
     - https://github.com/openshift-helm-charts/charts/releases/download/yugabytedb-yugaware-openshift-2024.2.0/yugaware-openshift-2024.2.0.tgz
     version: 2024.2.0
-generated: '2026-12-22T18:06:30.205532+00:00'
+generated: '2026-12-22T18:07:40.978681+00:00'
