@@ -24543,6 +24543,37 @@ entries:
     urls:
     - https://github.com/openshift-helm-charts/charts/releases/download/stclab-inc-wave-autoscale-helm-3.5.0/wave-autoscale-helm-3.5.0.tgz
     version: 3.5.0
+  - annotations:
+      charts.openshift.io/digest: sha256:4c7d9fe7e8a12ed1924164f4b28452301c4a1da2e5f28f233b36b65ccf03a5f1
+      charts.openshift.io/lastCertifiedTimestamp: '2026-12-23T07:39:24.071426+00:00'
+      charts.openshift.io/name: wave-autoscale
+      charts.openshift.io/provider: STCLAB
+      charts.openshift.io/providerType: partner
+      charts.openshift.io/submissionTimestamp: '2026-12-23T07:42:56.138805+00:00'
+      charts.openshift.io/supportedOpenShiftVersions: '>=4.13'
+      charts.openshift.io/testedOpenShiftVersion: 4.22.11
+    apiVersion: v2
+    appVersion: 3.5.1
+    description: AI-powered Kubernetes resource optimization and cost reduction solution
+    digest: 7eafb91ad5912b1db3af75f4a8be6055748893796fa19567db4e0f71cff305a2
+    home: https://wavek8s.com
+    icon: https://wavek8s.com/wa-logo-text.svg
+    keywords:
+    - autoscaling
+    - kubernetes
+    - cost-optimization
+    - machine-learning
+    - resource-management
+    - openshift
+    kubeVersion: '>= 1.26.0-0'
+    maintainers:
+    - email: team@wavek8s.com
+      name: STCLab Inc.
+    name: wave-autoscale-helm
+    type: application
+    urls:
+    - https://github.com/openshift-helm-charts/charts/releases/download/stclab-inc-wave-autoscale-helm-3.5.1/wave-autoscale-helm-3.5.1.tgz
+    version: 3.5.1
   wavefront:
   - annotations:
       charts.openshift.io/digest: sha256:663b50a03cf0adac0485f8731a1e0c8cb729b216f75ce9e43d1f09ffbe2faa1a
@@ -25758,4 +25789,4 @@ entries:
     urls:
     - https://github.com/openshift-helm-charts/charts/releases/download/yugabytedb-yugaware-openshift-2024.2.0/yugaware-openshift-2024.2.0.tgz
     version: 2024.2.0
-generated: '2026-12-22T18:09:39.702628+00:00'
+generated: '2026-12-23T07:42:55.941178+00:00'
