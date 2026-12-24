@@ -1,6 +1,7 @@
 chart:
   name: netbird
-  shortDescription: unknown
+  shortDescription: Self-hosted NetBird, Community or Enterprise Edition, on OpenShift
+    with Red Hat certified UBI images.
 providerDelivery: false
 publicPgpKey: unknown
 users:

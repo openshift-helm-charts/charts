@@ -1,0 +1,10 @@
+chart:
+  name: heym
+  shortDescription: Build and run AI agents on your own infrastructure.
+publicPgpKey: null
+providerDelivery: false
+users:
+  - githubUsername: mbakgun
+vendor:
+  label: heymrun
+  name: Heym Technologies
