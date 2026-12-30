@@ -22376,6 +22376,57 @@ entries:
     urls:
     - https://github.com/openshift-helm-charts/charts/releases/download/spatiumnorth-spatiumddi-1.1.0/spatiumddi-1.1.0.tgz
     version: 1.1.0
+  - annotations:
+      artifacthub.io/changes: "- kind: changed\n  description: \"See the release notes
+        for 1.1.1\"\n  links:\n    - name: Release notes\n      url: https://github.com/spatiumnorth/spatiumddi/releases/tag/1.1.1\n"
+      artifacthub.io/images: "- name: spatiumddi-api\n  image: ghcr.io/spatiumnorth/spatiumddi-api:1.1.1\n-
+        name: spatiumddi-frontend\n  image: ghcr.io/spatiumnorth/spatiumddi-frontend:1.1.1\n-
+        name: dns-bind9\n  image: ghcr.io/spatiumnorth/dns-bind9:1.1.1\n- name: dns-powerdns\n
+        \ image: ghcr.io/spatiumnorth/dns-powerdns:1.1.1\n- name: dns-technitium\n
+        \ image: ghcr.io/spatiumnorth/dns-technitium:1.1.1\n- name: dns-dnsdist\n
+        \ image: ghcr.io/spatiumnorth/dns-dnsdist:1.1.1\n- name: dhcp-kea\n  image:
+        ghcr.io/spatiumnorth/dhcp-kea:1.1.1\n- name: spatium-supervisor\n  image:
+        ghcr.io/spatiumnorth/spatium-supervisor:1.1.1\n- name: looking-glass\n  image:
+        ghcr.io/spatiumnorth/looking-glass:1.1.1\n"
+      artifacthub.io/license: Apache-2.0
+      artifacthub.io/links: "- name: Documentation\n  url: https://www.spatiumddi.com/\n-
+        name: Source\n  url: https://github.com/spatiumnorth/spatiumddi\n- name: Support\n
+        \ url: https://github.com/spatiumnorth/spatiumddi/issues\n"
+      artifacthub.io/prerelease: 'false'
+      charts.openshift.io/archs: x86_64
+      charts.openshift.io/digest: sha256:0b5adb56c8c10c2cd8417250ad5df5719b5036de048aea5613a211215a1f410a
+      charts.openshift.io/lastCertifiedTimestamp: '2026-12-30T15:17:48.169091+00:00'
+      charts.openshift.io/name: SpatiumDDI
+      charts.openshift.io/provider: Spatium North Inc.
+      charts.openshift.io/providerType: partner
+      charts.openshift.io/submissionTimestamp: '2026-12-30T15:24:20.217773+00:00'
+      charts.openshift.io/supportURL: https://github.com/spatiumnorth/spatiumddi/issues
+      charts.openshift.io/supportedOpenShiftVersions: '>=4.18'
+      charts.openshift.io/testedOpenShiftVersion: '4.22'
+    apiVersion: v2
+    appVersion: 1.1.1
+    description: "SpatiumDDI \u2014 all-in-one DDI (DNS, DHCP, IPAM) control plane
+      + optional managed service agents"
+    digest: 503ca41311b2ff82bb68d8af7092ed8e140f4941af3ddf91e49e4d4429ed3755
+    home: https://www.spatiumddi.com/
+    icon: https://www.spatiumddi.com/assets/logo-icon.svg
+    keywords:
+    - ipam
+    - dns
+    - dhcp
+    - ddi
+    - networking
+    kubeVersion: '>=1.31.0-0'
+    maintainers:
+    - name: SpatiumDDI Contributors
+      url: https://github.com/spatiumnorth/spatiumddi
+    name: spatiumddi
+    sources:
+    - https://github.com/spatiumnorth
+    type: application
+    urls:
+    - https://github.com/openshift-helm-charts/charts/releases/download/spatiumnorth-spatiumddi-1.1.1/spatiumddi-1.1.1.tgz
+    version: 1.1.1
   tokenvisor:
   - annotations:
       charts.openshift.io/digest: sha256:d9ad29d2d60038365c3dcbff262ab3d692159957f892b3996fa8825a8dcde25f
@@ -25789,4 +25840,4 @@ entries:
     urls:
     - https://github.com/openshift-helm-charts/charts/releases/download/yugabytedb-yugaware-openshift-2024.2.0/yugaware-openshift-2024.2.0.tgz
     version: 2024.2.0
-generated: '2026-12-23T07:42:55.941178+00:00'
+generated: '2026-12-30T15:24:20.075889+00:00'
