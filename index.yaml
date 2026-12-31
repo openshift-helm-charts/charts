@@ -24119,6 +24119,41 @@ entries:
     urls:
     - https://github.com/openshift-helm-charts/charts/releases/download/vistergy-vistergy-agent-server-0.1.32/vistergy-agent-server-0.1.32.tgz
     version: 0.1.32
+  - annotations:
+      charts.openshift.io/digest: sha256:8042c341caf831fe63bb81c11eed010fe16ef4c53f1bd387e83ada0a172e7f16
+      charts.openshift.io/lastCertifiedTimestamp: '2026-12-31T02:28:47.479718+00:00'
+      charts.openshift.io/name: Vistergy Agent Server
+      charts.openshift.io/provider: VISTERGY LTD
+      charts.openshift.io/providerType: partner
+      charts.openshift.io/submissionTimestamp: '2026-12-31T02:32:12.133668+00:00'
+      charts.openshift.io/supportedOpenShiftVersions: '>=4.14'
+      charts.openshift.io/testedOpenShiftVersion: '4.22'
+    apiVersion: v2
+    appVersion: '1.85'
+    description: Vistergy governed AI agent server for asset-intensive critical infrastructure.
+      Serves governed agents grounded in engineering and asset-management standards
+      (international, domain, or the owner's own), with an optional read connection
+      to IBM Maximo as the system of record. Answers cite their grounding and never
+      fabricate.
+    digest: 2808577daf0bd5e8c1ab183e2443414bbdb58e14bf4065388d83155bd0b5b669
+    home: https://vistergy.com
+    icon: https://atlas.vistergy.com/favicon.png
+    keywords:
+    - ai
+    - agents
+    - governed-ai
+    - asset-management
+    - maximo
+    - standards
+    kubeVersion: '>=1.27.0-0'
+    maintainers:
+    - email: directors@vistergy.com
+      name: Vistergy Ltd
+    name: vistergy-agent-server
+    type: application
+    urls:
+    - https://github.com/openshift-helm-charts/charts/releases/download/vistergy-vistergy-agent-server-0.1.33/vistergy-agent-server-0.1.33.tgz
+    version: 0.1.33
   voyager-gateway:
   - annotations:
       charts.openshift.io/digest: sha256:2f0cd4b5163a46b5386db672ce11b70929aeed21cb170703223ae6d4a511244e
@@ -25840,4 +25875,4 @@ entries:
     urls:
     - https://github.com/openshift-helm-charts/charts/releases/download/yugabytedb-yugaware-openshift-2024.2.0/yugaware-openshift-2024.2.0.tgz
     version: 2024.2.0
-generated: '2026-12-30T15:24:20.075889+00:00'
+generated: '2026-12-31T02:32:11.984271+00:00'
