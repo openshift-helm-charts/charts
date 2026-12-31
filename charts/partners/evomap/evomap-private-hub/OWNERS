@@ -1,0 +1,11 @@
+chart:
+  name: evomap-private-hub
+  shortDescription: Deploy EvoMap Private Hub for self-hosted AI agent collaboration
+    on Red Hat OpenShift.
+providerDelivery: false
+publicPgpKey: unknown
+users:
+- githubUsername: somethingwentwell
+vendor:
+  label: evomap
+  name: EVOMAP PTE. LTD.
